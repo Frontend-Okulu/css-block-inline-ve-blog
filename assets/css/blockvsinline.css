@@ -1,0 +1,36 @@
+.quote {
+  background-color: lightcoral;
+  max-width: 400px;
+  margin: 0;
+}
+
+.content {
+  background-color: lightblue;
+  width: 500px;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.bigger {
+  font-size: 2em;
+}
+
+.btn {
+  /* eğer block kısmında padding vb kullanacaksak inline elementlere
+  display: inline-block diyebiliriz yoksa padding tam beklediğimiz
+  gibi çalışmaz. bunun yerine elementler collapse olabilir. */
+  display: inline-block;
+  background-color: lightblue;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  padding-inline: 14px;
+  padding-block: 12px;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: rgb(148, 220, 244);
+}

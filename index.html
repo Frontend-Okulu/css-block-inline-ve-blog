@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Css Çalışmaları</title>
+  <!-- css eklemelerinde sıra çok önemlidir -->
+  <!-- doğru konumlandırma yapamazsak, tanımlarımız ezilebilir -->
+  <!-- ezmek = override -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/inheritance.css">
+  <link rel="stylesheet" href="assets/css/blockvsinline.css">
+</head>
+<body>
+  <h2>CSS ile kalıtım - inheritance</h2>
+  <ul>
+    <li>Lorem ipsum</li>
+    <li>Lorem ipsum</li>
+    <li>
+      Lorem ipsum
+      <ul>
+        <li>dolor sit</li>
+        <li>
+          dolor sit
+          <ul>
+            <li>Lorem, ipsum dolor.</li>
+            <li>Lorem, ipsum dolor.</li>
+            <li>Lorem, ipsum dolor.</li>
+          </ul>
+        </li>
+        <li>dolor sit</li>
+      </ul>
+    </li>
+  </ul>
+  <p>Lorem ipsum dolor <a href="#">sit amet</a> consectetur adipisicing elit. Dolore, reiciendis.</p>
+  <ul>
+    <li>dolor sit</li>
+    <li>dolor sit</li>
+    <li>dolor sit</li>
+  </ul>
+
+  <h2>Margin Collapsing</h2>
+  <p>Birbirine değen marginlerin iç içe geçme olayına margin collapsing denir.</p>
+  <p>Mesela buradaki p elementlerini inceleyerek görebilirsiniz.</p>
+
+  <h2>Inline elementler ve img</h2>
+  <p>Lorem <mark>ipsum dolor sit amet consectetur</mark> adipisicing elit. Corporis, omnis. Omnis sunt animi dolore nisi doloribus deserunt laudantium! <strong>Eius</strong>, <strong>quis ipsa corrupti ea nobis</strong> voluptate, ducimus aliquam <em>aut iusto molestias eaque eligendi</em> est tenetur fugit? <q>Veritatis distinctio tenetur nulla</q> voluptas. Ex unde perferendis totam saepe <time datetime="">19.30</time> numquam recusandae eum veniam dignissimos perspiciatis! Quae neque sit autem quasi consequatur nobis vel nam?</p>
+
+  <p>
+    minik kurbağa minik <span class="bigger">kurbağa</span> kuyruğun nerede?
+    <img src="https://picsum.photos/id/237/200/150" alt="Kara köpke yavrusu"> merhaba
+    <img src="https://picsum.photos/id/237/100/75" alt="Kara köpke yavrusu"> nasılsınız
+    <img src="https://picsum.photos/id/237/50/50" alt="Kara köpke yavrusu"> acaba?
+  </p>
+
+  <p>benim harika bir <a href="#" class="btn">buton</a>'um var</p>
+  <p>benim harika bir <a href="#" class="btn">buton</a>'um var</p>
+
+  <h2>Block Elementler ve Inline Elementler</h2>
+  <p>Block = blok, inline = satır içi</p>
+  <blockquote class="quote">bir yazılımcının 1 ayda yaptığını, iki yazılımcı 2 ayda yapar.</blockquote>
+  <blockquote class="quote">bir yazılımcının 1 ayda yaptığını, iki yazılımcı 2 ayda yapar.</blockquote>
+
+  <div class="content">
+    <h3>Buraya başlık gelecek</h3>
+    <p>Bu bir metin paragrafıdır. Bunun içine metinler yazılır.</p>
+    <p>Bu bir metin paragrafıdır. Bunun içine metinler yazılır.</p>
+  </div>
+
+
+</body>
+</html>
