@@ -1,0 +1,118 @@
+/* lite css reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  line-height: 28px;
+  color: #212121;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Montserrat", sans-serif;
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.4px;
+  margin-bottom: 28px;
+}
+
+h2 {
+  font-size: 30px;
+  line-height: 37px;
+  letter-spacing: -0.35px;
+  margin-bottom: 32px;
+}
+
+h3 {
+  font-size: 20px;
+  line-height: 30px;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 28px;
+}
+
+blockquote {
+  background-color: #ECF1F8;
+  text-align: center;
+  padding: 94px 120px;
+  border-radius: 12px;
+  margin-bottom: 80px;
+}
+
+blockquote h2 {
+  margin-bottom: 50px;
+}
+
+blockquote h3 {
+  margin-bottom: 0;
+}
+
+/* kapsayici element */
+.container {
+  width: 1110px;
+  /* yatayda block elementleri ortalamak icin margin-inline: auto; */
+  /* inline yatayda demek, hem sol hem sag icin kisaca bu yazimi kullanabilirim */
+  margin-inline: auto;
+}
+
+.content {
+  margin-bottom: 80px;
+}
+
+.content-left-img {
+  float: left;
+  margin-right: 24px;
+}
+
+.content-right-img {
+  float: right;
+  margin-left: 24px;
+}
+
+.author {
+  color: #52647C;
+  font-size: 14px;
+  line-height: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #EAEAEA;
+  /* tasarim butun ele alinip bu olculendirme tekrar degelendirilmelidir */
+  margin-bottom: 44px;
+}
+
+.author img {
+  /* yuzde ile calisiyorsak kodlama esnasında % isareti sona eklenir */
+  /* %50 -> 50% */
+  border-radius: 50% !important;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.author a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.author-separator {
+  margin-inline: 8px;
+}
+
+.container img {
+  border-radius: 12px;
+}
+
+.full-size-image {
+  margin-bottom: 26px;
+}
+
+.full-size-image img {
+  display: block;
+}
+
